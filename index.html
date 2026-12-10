@@ -179,6 +179,6 @@ footer b{color:#d8e2ec}
 </div></section>
 
 <footer><div class="wrap fb"><div><b>US Construction Projects</b> · usconstructionprojects.org</div><div>© 2026 · Project data compiled from public records (NYC Open Data, ACRIS, public award notices). Buyers are responsible for lawful outreach to contacts provided.</div></div></footer>
-<script>document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.reset();});</script>
+<script>document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();var f=this,ok=document.getElementById('ok');var d=new URLSearchParams(new FormData(f));d.append('_subject','New preview request — US Construction Projects');d.append('_captcha','false');d.append('_template','table');fetch('https://formsubmit.co/ajax/contact@usconstructionprojects.org',{method:'POST',body:d}).then(function(r){if(!r.ok)throw 0;ok.textContent='Thank you — your request was received. We\'ll reply with your free preview.';ok.style.display='block';f.reset();}).catch(function(){ok.textContent='Something went wrong — please email us directly at contact@usconstructionprojects.org';ok.style.display='block';});});</script>
 </body>
 </html>
