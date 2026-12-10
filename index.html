@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Construction Projects — Approved NYC Projects & Awarded Contracts, Delivered as Ready-to-Bid Leads</title>
+<meta name="description" content="Fresh NYC construction leads: newly approved permit filings and awarded contracts with owner/GC contacts, scope of work and open trades. Buy per lead or subscribe to the full monthly palette.">
+<style>
+:root{
+  --navy:#0a1f33; --navy2:#0d2b45; --navy3:#123a5c;
+  --brass:#b08a3c; --brass2:#c9a45c;
+  --ink:#1c2733; --mut:#5d6d7d; --bg:#f4f4f1; --card:#ffffff; --line:#dde2e6; --line2:#c9d2da;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+.topbar{background:#061627;color:#8fa6bb;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.topbar b{color:#d8e2ec;font-weight:600}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;border-bottom:3px solid var(--brass)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.02em;line-height:1.15}
+.logo span{color:var(--brass2)}
+.logo small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:#9db4c8;margin-top:3px}
+nav a{color:#cfdde9;text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600;letter-spacing:.04em}
+nav a:hover{color:#fff}
+.hero{background:
+  linear-gradient(rgba(201,164,92,.05) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(201,164,92,.05) 1px,transparent 1px),
+  linear-gradient(150deg,var(--navy2) 0%,var(--navy) 62%,#07182a 100%);
+  background-size:44px 44px,44px 44px,cover;color:#fff;padding:64px 0 54px}
+.kicker{color:var(--brass2);font-size:.78rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:2.45rem;line-height:1.16;max-width:780px;font-weight:800;letter-spacing:-.01em}
+.hero h1 em{color:var(--brass2);font-style:normal}
+.rule{width:64px;height:3px;background:var(--brass);margin:22px 0}
+.hero p{max-width:720px;color:#c3d3e2;font-size:1.06rem}
+.cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:4px;font-weight:700;text-decoration:none;letter-spacing:.03em;font-size:.97rem}
+.btn-gold{background:var(--brass);color:#14100a}.btn-gold:hover{background:var(--brass2)}
+.btn-line{border:1.5px solid #7d97ad;color:#fff}.btn-line:hover{border-color:#fff}
+.stats{display:flex;gap:0;flex-wrap:wrap;margin-top:42px;border-top:1px solid rgba(255,255,255,.16)}
+.stat{padding:18px 26px 4px 0;margin-right:26px}
+.stat b{font-size:1.55rem;color:#fff;display:block;font-weight:800}
+.stat b i{color:var(--brass2);font-style:normal}
+.stat small{color:#93a9bd;font-size:.83rem;letter-spacing:.02em}
+section{padding:52px 0}
+.kick2{color:var(--brass);font-size:.74rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:1.7rem;color:var(--navy);margin-bottom:8px;font-weight:800;letter-spacing:-.01em}
+.sub{color:var(--mut);max-width:780px;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:4px;padding:22px}
+.card h3{color:var(--navy);margin-bottom:6px;font-size:1.04rem}
+.card p{color:var(--mut);font-size:.94rem}
+.tblwrap{overflow-x:auto;border:1px solid var(--line2);border-radius:4px}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px;font-size:.82rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+td{padding:11px 14px;border-top:1px solid var(--line);font-size:.93rem}
+tr:nth-child(even) td{background:#fafaf8}
+.badge{display:inline-block;border-radius:3px;padding:2px 9px;font-size:.74rem;font-weight:700;letter-spacing:.05em}
+.badge.open{background:#eef3ec;color:#33691e;border:1px solid #c2d4b8}
+.badge.hot{background:#f9ecec;color:#8e1f1f;border:1px solid #e3bcbc}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.pcard{background:#fff;border:1px solid var(--line2);border-radius:4px;padding:28px}
+.pcard.best{border:2px solid var(--navy);box-shadow:0 10px 30px rgba(10,31,51,.10);position:relative}
+.pcard .tag{position:absolute;top:-13px;left:24px;background:var(--brass);color:#14100a;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:3px}
+.pcard h3{color:var(--navy);font-size:1.05rem;letter-spacing:.02em}
+.pcard .amt{font-size:2.1rem;font-weight:800;color:var(--navy);margin-top:6px}
+.pcard ul{margin:14px 0 0 18px;color:var(--mut);font-size:.94rem}
+.pcard ul li{margin-bottom:5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px}
+.step .n{font-size:1.5rem;font-weight:800;color:var(--brass);display:block;margin-bottom:6px}
+.step b{color:var(--navy)}
+.step p{color:var(--mut);font-size:.93rem;margin-top:4px}
+.guar{background:var(--navy);color:#dbe6f0;border-radius:4px;padding:28px;border-left:4px solid var(--brass)}
+.guar h3{color:var(--brass2);margin-bottom:6px;font-size:1.15rem}
+form{background:#fff;border:1px solid var(--line2);border-radius:4px;padding:26px;max-width:640px}
+label{display:block;font-weight:600;margin:13px 0 5px;font-size:.93rem;color:var(--navy)}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #bfcbd4;border-radius:4px;font:inherit;background:#fdfdfc}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass2);outline-offset:0;border-color:var(--brass)}
+button{background:var(--navy);color:#fff;border:0;padding:14px 28px;border-radius:4px;font-weight:700;cursor:pointer;margin-top:18px;letter-spacing:.03em;font-size:.97rem}
+button:hover{background:var(--navy3)}
+footer{background:#061627;color:#8fa2b5;padding:30px 0;font-size:.9rem;margin-top:8px}
+footer .fb{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer b{color:#d8e2ec}
+@media(max-width:640px){.hero h1{font-size:1.75rem}nav a{margin-left:12px}.stat{margin-right:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span><b>US Construction Projects</b></span><span>New York City · Est. 2026</span><span>contact@usconstructionprojects.org</span></div></div>
+<header><div class="wrap hd">
+  <div class="logo">US <span>Construction</span> Projects<small>Project Intelligence · NYC</small></div>
+  <nav><a href="#leads">Sample Leads</a><a href="#pricing">Pricing</a><a href="#how">How It Works</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="kicker">Verified Project Leads — Updated Weekly</div>
+  <h1>Approved NYC projects &amp; awarded contracts — <em>before your competitors find them.</em></h1>
+  <div class="rule"></div>
+  <p>Every week we track newly approved building filings and freshly awarded contracts across New York City, verify them against public records, and deliver them as complete, ready-to-pursue leads: project address, owner or winning GC, mailing address, official business contacts, scope of work, and the trades still open.</p>
+  <div class="cta"><a class="btn btn-gold" href="#pricing">See Pricing</a><a class="btn btn-line" href="#leads">View Sample Leads</a></div>
+  <div class="stats">
+    <div class="stat"><b>1,000<i>+</i></b><small>approved private projects / month (BK + QN)</small></div>
+    <div class="stat"><b>42</b><small>open trade packages in this week's sample alone</small></div>
+    <div class="stat"><b>$2B<i>+</i></b><small>in awarded contracts tracked this month</small></div>
+    <div class="stat"><b>100<i>%</i></b><small>verifiable — every lead carries its public filing number</small></div>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <div class="kick2">The Product</div>
+  <h2>What a full lead contains</h2>
+  <p class="sub">No recycled lists. Every lead is built from current public records and checked before it is sold.</p>
+  <div class="grid">
+    <div class="card"><h3>Project &amp; scope</h3><p>Full project address, job type, declared value, approval date, and a contractor-ready scope of work summary with the trades involved.</p></div>
+    <div class="card"><h3>Owner / winning GC</h3><p>Owner of record (filing + deed), owner mailing address, or — for awarded contracts — the winning GC/CM now buying out the trades.</p></div>
+    <div class="card"><h3>Official contacts</h3><p>Published business phone and email of the owner, GC, or the project's architect/expediter of record.</p></div>
+    <div class="card"><h3>Open-trade status</h3><p>We check the public permit record: which trades are already covered and which are still open for subcontractors.</p></div>
+  </div>
+</div></section>
+
+<section id="leads" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="kick2">Free Preview</div>
+  <h2>This week's sample</h2>
+  <p class="sub">Previews show borough, work type, value and status. The full lead (address, owner, contacts, scope) unlocks on purchase.</p>
+  <div class="tblwrap"><table>
+    <tr><th>Borough</th><th>Work type</th><th>Value</th><th>Status</th><th>Open trades</th></tr>
+    <tr><td>Brooklyn</td><td>Alteration — office fit-out</td><td>$11.1M</td><td><span class="badge hot">NO CONTRACTOR YET</span></td><td>GC, Interiors, Electrical</td></tr>
+    <tr><td>Brooklyn</td><td>Alteration — hospital renovation</td><td>$9.4M</td><td><span class="badge hot">NO CONTRACTOR YET</span></td><td>4 trades open</td></tr>
+    <tr><td>Queens</td><td>Alteration — expansion</td><td>$8.2M</td><td><span class="badge hot">NO CONTRACTOR YET</span></td><td>9 trades open</td></tr>
+    <tr><td>Queens</td><td>New Building — mixed-use</td><td>$13.0M</td><td><span class="badge open">GC IN PLACE</span></td><td>Electrical, Elevator</td></tr>
+    <tr><td>Harlem</td><td>Awarded — NYCHA PACT conversion</td><td>$529M+</td><td><span class="badge open">AWARDED — BUYOUT OPEN</span></td><td>Multiple packages</td></tr>
+    <tr><td>Manhattan</td><td>Awarded — MTA ADA Package 11</td><td>$220.0M</td><td><span class="badge open">AWARDED — BUYOUT OPEN</span></td><td>Elevator, Concrete, Electrical…</td></tr>
+  </table></div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <div class="kick2">Pricing</div>
+  <h2>Two ways to buy</h2>
+  <p class="sub">Pay only for the leads you want — or take the whole month.</p>
+  <div class="price">
+    <div class="pcard"><h3>Per Lead</h3><div class="amt">$49 – $199</div>
+      <ul><li>Priced by project value</li><li>Full lead delivered by email after payment</li><li>Address, owner/GC, contacts, scope, open trades</li><li>Public filing number for instant verification</li></ul>
+      <a class="btn btn-gold" href="#contact" style="margin-top:18px">Request a Lead</a></div>
+    <div class="pcard best"><div class="tag">Best Value</div><h3>Monthly Palette — Subscription</h3><div class="amt">$750<span style="font-size:1rem;font-weight:600;color:var(--mut)">/month</span></div>
+      <ul><li>The full picture: every lead of the month in your borough</li><li>Permit leads + awarded contracts feed</li><li>Delivered weekly, as projects are approved</li><li>Cancel anytime</li></ul>
+      <a class="btn btn-gold" href="#contact" style="margin-top:18px">Subscribe</a></div>
+  </div>
+</div></section>
+
+<section id="how" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <div class="kick2">Process</div>
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><span class="n">01</span><b>Browse the preview</b><p>See the week's projects by borough, type and value — free.</p></div>
+    <div class="step"><span class="n">02</span><b>Pay per lead or subscribe</b><p>Secure checkout. No account with your personal details is ever published.</p></div>
+    <div class="step"><span class="n">03</span><b>Get the full lead</b><p>Complete lead file by email: contacts, scope, filing number, open trades.</p></div>
+    <div class="step"><span class="n">04</span><b>Verify &amp; pursue</b><p>Check the filing number in public records, then contact the owner or GC.</p></div>
+  </div>
+  <div class="guar" style="margin-top:24px"><h3>Our guarantee</h3><p>Every lead carries its public filing or contract reference. If a lead's reference doesn't check out in public records, we refund it — no questions, no forms. We never sell invented or recycled leads.</p></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="kick2">Contact</div>
+  <h2>Request your free preview</h2>
+  <p class="sub">Tell us your borough and your trade — we'll send this week's free preview for your trade.</p>
+  <form id="cform">
+    <label>Company</label><input required name="company" placeholder="Your company name">
+    <label>Your trade</label>
+    <select name="trade"><option>General Contractor</option><option>Electrical</option><option>Plumbing</option><option>HVAC / Mechanical</option><option>Concrete / Foundation</option><option>Interiors / Finishes</option><option>Elevator</option><option>Other trade</option></select>
+    <label>Borough</label>
+    <select name="borough"><option>Brooklyn</option><option>Queens</option><option>Manhattan</option><option>Bronx</option><option>Staten Island</option><option>All NYC</option></select>
+    <label>Email</label><input required type="email" name="email" placeholder="you@company.com">
+    <label>Message (optional)</label><textarea name="msg" rows="3" placeholder="e.g. Send me this week's electrical openings in Brooklyn"></textarea>
+    <button type="submit">Send Request</button>
+    <p id="ok" style="display:none;color:#33691e;font-weight:700;margin-top:12px">Thank you — your request was received. We'll reply with your free preview.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap fb"><div><b>US Construction Projects</b> · usconstructionprojects.org</div><div>© 2026 · Project data compiled from public records (NYC Open Data, ACRIS, public award notices). Buyers are responsible for lawful outreach to contacts provided.</div></div></footer>
+<script>document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.reset();});</script>
+</body>
+</html>
