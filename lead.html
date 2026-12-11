@@ -141,8 +141,8 @@ nav a{margin:0 10px}
     document.getElementById('ldScope').textContent=r[3];
     var cta=document.getElementById('ldCta');
     var note=document.getElementById('ldNote');
-    if(!r[2] || r[2]>200000){ cta.textContent='Monthly Palette exclusive — included in the $995/month subscription'; cta.href='/pricing.html'; note.textContent='Projects above $200,000 are never sold individually — they come only with the Monthly Palette ($995/month). Mention Lead #'+id+' when you subscribe.'; }
-    else { note.textContent='Per-lead price $79–$129 for projects of $10,000–$200,000. Your first full lead is free to test. Mention Lead #'+id+' in your request.'; }
+    if(!r[2] || r[2]>200000){ cta.textContent='Monthly Palette exclusive — included in the $995/month subscription'; cta.href='/pricing.html'; note.textContent='Projects above $200,000 are never sold individually — they come only with the Monthly Palette ($995/month). Mention Lead #'+id+' when you subscribe. Pay by card, Apple Pay or PayPal.'; }
+    else { note.textContent='Per-lead price $79–$129 for projects of $10,000–$200,000. Your first full lead is free to test. Mention Lead #'+id+' in your request. Pay by card, Apple Pay or PayPal.'; }
     var url='https://usconstructionprojects.org/lead.html?id='+id;
     var t=encodeURIComponent(r[1]+' — '+r[0]+' — '+money(r[2]));
     document.getElementById('shFb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
