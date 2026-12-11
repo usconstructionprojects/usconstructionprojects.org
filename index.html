@@ -191,18 +191,22 @@ footer b{color:#d8e2ec}
   <p class="sub">Tell us your borough and your trade — we'll send this week's free preview for your trade.</p>
   <form id="cform">
     <label>Company</label><input required name="company" placeholder="Your company name">
+    <label>I am buying as</label>
+    <select name="buyer_type"><option>Contractor (company)</option><option>Individual</option></select>
+    <label>License # (optional)</label><input name="license" placeholder="e.g. NYC HIC / DOB license, if any">
     <label>Your trade</label>
     <select name="trade"><option>General Contractor</option><option>Electrical</option><option>Plumbing</option><option>HVAC / Mechanical</option><option>Concrete / Foundation</option><option>Interiors / Finishes</option><option>Elevator</option><option>Other trade</option></select>
     <label>Borough</label>
     <select name="borough"><option>Brooklyn</option><option>Queens</option><option>Manhattan</option><option>Bronx</option><option>Staten Island</option><option>All NYC</option></select>
     <label>Email</label><input required type="email" name="email" placeholder="you@company.com">
     <label>Message (optional)</label><textarea name="msg" rows="3" placeholder="e.g. Send me this week's electrical openings in Brooklyn"></textarea>
+    <label style="display:flex;gap:9px;align-items:flex-start;font-weight:500;text-transform:none;letter-spacing:0;font-size:.92rem;color:var(--ink)"><input type="checkbox" required name="terms_agreed" value="yes" style="width:auto;margin-top:4px"> I agree to the <a href="/terms.html" target="_blank" style="text-decoration:underline">Terms &amp; Lead Policy</a> — one-time agreement covering all my lead purchases and any monthly subscription.</label>
     <button type="submit">Send Request</button>
     <p id="ok" style="display:none;color:#33691e;font-weight:700;margin-top:12px">Thank you — your request was received. We'll reply with your free preview.</p>
   </form>
 </div></section>
 
-<footer><div class="wrap fb"><div><b>US Construction Projects</b> · usconstructionprojects.org</div><div>© 2026 · Project data compiled from public records (NYC Open Data, ACRIS, public award notices). Buyers are responsible for lawful outreach to contacts provided.</div></div></footer>
+<footer><div class="wrap fb"><div><b>US Construction Projects</b> · usconstructionprojects.org · <a href="/terms.html" style="text-decoration:underline">Terms &amp; Lead Policy</a></div><div>© 2026 · Project data compiled from public records (NYC Open Data, ACRIS, public award notices). Buyers are responsible for lawful outreach to contacts provided.</div></div></footer>
 <script>document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();var f=this,ok=document.getElementById('ok');var d=new URLSearchParams(new FormData(f));d.append('_subject','New preview request — US Construction Projects');d.append('_captcha','false');d.append('_template','table');ok.textContent='Sending…';ok.style.display='block';var done=false;function show(){if(done)return;done=true;ok.textContent='Thank you — your request was received. We\'ll reply with your free preview. If you don\'t hear back within one business day, email us directly at contact@usconstructionprojects.org.';f.reset();}fetch('https://formsubmit.co/ajax/contact@usconstructionprojects.org',{method:'POST',body:d}).then(show).catch(show);setTimeout(show,4000);});</script>
 </body>
 </html>
