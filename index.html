@@ -103,7 +103,8 @@ footer b{color:#d8e2ec}
 nav a{margin:0 10px}
 @media(min-width:861px){.masthead{width:min(720px,62%)}.hd{padding-top:20px}nav a{font-size:1.02rem;margin:0 14px}.hero h1{font-size:2.7rem}}
 @media(max-width:860px){nav{display:flex;flex-wrap:wrap;justify-content:center;row-gap:10px;max-width:100%}nav a{margin:0 8px;font-size:.98rem}html,body{overflow-x:hidden}}
-.payopts{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}.payopts input{position:absolute;opacity:0;pointer-events:none}.payopts label{border:1.5px solid #c9d2da;border-radius:6px;padding:12px 20px;font-weight:700;color:var(--navy);cursor:pointer;background:#fff;font-size:.95rem;text-transform:none;letter-spacing:0}.payopts label.pm-card{background:linear-gradient(90deg,#1a1f71,#2b3a8f);color:#fff;border-color:#1a1f71}.payopts label.pm-apple{background:#000;color:#fff;border-color:#000}.payopts label.pm-paypal{background:linear-gradient(90deg,#003087,#009cde);color:#fff;border-color:#003087;font-style:italic}.payopts input:checked+label.pm-card,.payopts input:checked+label.pm-apple,.payopts input:checked+label.pm-paypal{box-shadow:inset 0 0 0 3px var(--brass)}
+.payopts{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}.payopts input{position:absolute;opacity:0;pointer-events:none}.payopts label{border:1.5px solid #c9d2da;border-radius:6px;padding:12px 20px;font-weight:700;color:var(--navy);cursor:pointer;background:#fff;font-size:.95rem;text-transform:none;letter-spacing:0}.mc{display:inline-flex;margin:0 5px;vertical-align:-2px}.mc i{width:14px;height:14px;border-radius:50%;display:inline-block}.mc i:first-child{background:#eb001b}.mc i:last-child{background:#f79e1b;margin-left:-5px;opacity:.92}
+.payopts label.pm-card{background:#fff;color:#1a1f71;border-color:#c9d2da}.payopts label.pm-apple{background:#000;color:#fff;border-color:#000}.payopts label.pm-paypal{background:linear-gradient(90deg,#003087,#009cde);color:#fff;border-color:#003087;font-style:italic}.payopts input:checked+label.pm-card,.payopts input:checked+label.pm-apple,.payopts input:checked+label.pm-paypal{box-shadow:inset 0 0 0 3px var(--brass)}
 .payopts input:checked+label{border-color:var(--brass);background:#fdf6e3;box-shadow:inset 0 0 0 2px var(--brass)}
 </style>
 </head>
@@ -160,7 +161,7 @@ nav a{margin:0 10px}
     <label>Message (optional)</label><textarea name="msg" rows="3" placeholder="e.g. Send me this week's electrical openings in Brooklyn"></textarea>
     <label style="margin-top:14px">Payment method</label>
     <div class="payopts" role="radiogroup" aria-label="Payment method">
-      <input type="radio" id="pm-card" name="payment_method" value="Card" checked><label for="pm-card" class="pm-card">Card</label>
+      <input type="radio" id="pm-card" name="payment_method" value="Card" checked><label for="pm-card" class="pm-card"><b style="color:#1a1f71;font-style:italic;letter-spacing:.02em">VISA</b> <span class="mc"><i></i><i></i></span><span style="background:#2e77bc;color:#fff;font-size:.7rem;padding:2px 5px;border-radius:3px;font-weight:800;vertical-align:2px">AMEX</span></label>
       <input type="radio" id="pm-apple" name="payment_method" value="Apple Pay"><label for="pm-apple" class="pm-apple">&nbsp;Pay</label>
       <input type="radio" id="pm-paypal" name="payment_method" value="PayPal"><label for="pm-paypal" class="pm-paypal">PayPal</label>
     </div>
