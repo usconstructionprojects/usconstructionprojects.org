@@ -63,6 +63,14 @@ var PROPERTIES = {
   {"id": "FF-018", "loc": "Pinewood, SC", "type": "Single Family Home", "value": 200000, "valueLabel": "List price"},
   {"id": "FF-019", "loc": "Fairbanks, AK", "type": "Single Family Home", "value": 285000, "valueLabel": "List price"},
   {"id": "FF-020", "loc": "Fairbanks, AK", "type": "Single Family Home", "value": 260000, "valueLabel": "List price"},
-  {"id": "FF-021", "loc": "Las Vegas, NV", "type": "Single Family Home", "value": 90000, "valueLabel": "List price"}
+  {"id": "FF-021", "loc": "Las Vegas, NV", "type": "Single Family Home", "value": 90000, "valueLabel": "List price"},
+  {"id": "FF-022", "loc": "Puna, HI", "type": "Land", "value": 68623.52, "valueLabel": "Upset price (taxes, penalty, interest & costs — an upset price is not a market price)"},
+  {"id": "FF-023", "loc": "Puna, HI", "type": "Land", "value": 4596.4, "valueLabel": "Upset price (taxes, penalty, interest & costs — an upset price is not a market price)"},
+  {"id": "FF-024", "loc": "Keaau, HI", "type": "Land", "value": 26643.67, "valueLabel": "Upset price (taxes, penalty, interest & costs — an upset price is not a market price)"},
+  {"id": "FF-025", "loc": "Keaau, HI", "type": "Land", "value": 28961.69, "valueLabel": "Upset price (taxes, penalty, interest & costs — an upset price is not a market price)"},
+  {"id": "FF-026", "loc": "Almond, WI", "type": "Not published in source", "value": 21050, "valueLabel": "Minimum Bid"},
+  {"id": "FF-027", "loc": "Stevens Point, WI", "type": "Not published in source", "value": 74600, "valueLabel": "Minimum Bid"},
+  {"id": "FF-028", "loc": "Burlington, VT", "type": "Not published in source", "value": 125734.92, "valueLabel": "Taxes, interest, costs & penalties due"},
+  {"id": "FF-029", "loc": "Burlington, VT", "type": "Not published in source", "value": 117611.96, "valueLabel": "Taxes, interest, costs & penalties due"}
 ]
 };
