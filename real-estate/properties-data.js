@@ -31,7 +31,14 @@ var PROPERTIES = {
   {"id": "RE-023", "loc": "Knoxville, TN", "type": "Single Family Home", "value": 280000, "valueLabel": "List price"},
   {"id": "RE-024", "loc": "Virginia Beach, VA", "type": "Single Family Home", "value": 252000, "valueLabel": "List price"},
   {"id": "RE-025", "loc": "Bucksport, ME", "type": "Single Family Home", "value": 259000, "valueLabel": "List price (price reduced)"},
-  {"id": "RE-026", "loc": "Beaumont, TX", "type": "Single Family Home", "value": 70000, "valueLabel": "List price"}
+  {"id": "RE-026", "loc": "Beaumont, TX", "type": "Single Family Home", "value": 70000, "valueLabel": "List price"},
+  {"id": "RE-027", "loc": "Brooklyn, NY", "type": "Single Family Home", "value": 550000, "valueLabel": "List price"},
+  {"id": "RE-028", "loc": "Riverside, NJ", "type": "Single Family Home", "value": 250000, "valueLabel": "List price"},
+  {"id": "RE-029", "loc": "New Britain, CT", "type": "Single Family Home", "value": 222000, "valueLabel": "List price"},
+  {"id": "RE-030", "loc": "New Britain, CT", "type": "Single Family Home", "value": 235000, "valueLabel": "List price"},
+  {"id": "RE-031", "loc": "Bethlehem, PA", "type": "Single Family Home", "value": 208000, "valueLabel": "List price"},
+  {"id": "RE-032", "loc": "Levittown, PA", "type": "Single Family Home", "value": 380000, "valueLabel": "List price"},
+  {"id": "RE-033", "loc": "Baltimore, MD", "type": "Single Family Home", "value": 315000, "valueLabel": "List price"}
 ],
 "foreclosure": [
   {"id": "FC-001", "loc": "Denham Springs, LA", "type": "Single Family Home", "value": 305000, "valueLabel": "List price"},
@@ -40,7 +47,23 @@ var PROPERTIES = {
   {"id": "FC-004", "loc": "Selma, OR", "type": "Single Family Home", "value": 106250, "valueLabel": "Starting Bid"},
   {"id": "FC-005", "loc": "Cheney, WA", "type": "Land", "value": 54608.57, "valueLabel": "Minimum Bid"},
   {"id": "FC-006", "loc": "Cleveland, TX", "type": "Single Family Home", "value": 240240, "valueLabel": "List price (price reduced)"},
-  {"id": "FC-007", "loc": "West Columbia, TX", "type": "Single Family Home", "value": 270000, "valueLabel": "List price"}
+  {"id": "FC-007", "loc": "West Columbia, TX", "type": "Single Family Home", "value": 270000, "valueLabel": "List price"},
+  {"id": "FC-008", "loc": "Averill Park, NY", "type": "Single Family Home", "value": 250000, "valueLabel": "List price"},
+  {"id": "FC-009", "loc": "Runnemede, NJ", "type": "Single Family Home", "value": 209000, "valueLabel": "List price"},
+  {"id": "FC-010", "loc": "Egg Harbor Twp, NJ", "type": "Single Family Home", "value": 429000, "valueLabel": "List price"},
+  {"id": "FC-011", "loc": "Ocean, NJ", "type": "Single Family Home", "value": 860000, "valueLabel": "List price"},
+  {"id": "FC-012", "loc": "Cherry Hill, NJ", "type": "Condo", "value": 75000, "valueLabel": "List price"},
+  {"id": "FC-013", "loc": "West Brookfield, MA", "type": "Single Family Home", "value": 280000, "valueLabel": "List price"},
+  {"id": "FC-014", "loc": "New Britain, CT", "type": "Single Family Home", "value": 194000, "valueLabel": "List price"},
+  {"id": "FC-015", "loc": "Phillipsburg, PA", "type": "Single Family Home", "value": 157500, "valueLabel": "List price"},
+  {"id": "FC-016", "loc": "Blossburg, PA", "type": "Single Family Home", "value": 125550, "valueLabel": "List price"},
+  {"id": "FC-017", "loc": "Plains, PA", "type": "Single Family Home", "value": 166500, "valueLabel": "List price"},
+  {"id": "FC-018", "loc": "Houston, PA", "type": "Single Family Home", "value": 175000, "valueLabel": "List price"},
+  {"id": "FC-019", "loc": "Baltimore, MD", "type": "Single Family Home", "value": 106200, "valueLabel": "List price"},
+  {"id": "FC-020", "loc": "Bangor, ME", "type": "Single Family Home", "value": 249000, "valueLabel": "List price"},
+  {"id": "FC-021", "loc": "West Warwick, RI", "type": "Condo", "value": 292000, "valueLabel": "List price"},
+  {"id": "FC-022", "loc": "Tiverton, RI", "type": "Condo", "value": 268000, "valueLabel": "List price"},
+  {"id": "FC-023", "loc": "New Hampton, NH", "type": "Single Family Home", "value": 220000, "valueLabel": "List price"}
 ],
 "fixflip": [
   {"id": "FF-001", "loc": "Willimantic, CT", "type": "Single Family Home", "value": 235000, "valueLabel": "List price"},
@@ -71,6 +94,17 @@ var PROPERTIES = {
   {"id": "FF-026", "loc": "Almond, WI", "type": "Not published in source", "value": 21050, "valueLabel": "Minimum Bid"},
   {"id": "FF-027", "loc": "Stevens Point, WI", "type": "Not published in source", "value": 74600, "valueLabel": "Minimum Bid"},
   {"id": "FF-028", "loc": "Burlington, VT", "type": "Not published in source", "value": 125734.92, "valueLabel": "Taxes, interest, costs & penalties due"},
-  {"id": "FF-029", "loc": "Burlington, VT", "type": "Not published in source", "value": 117611.96, "valueLabel": "Taxes, interest, costs & penalties due"}
+  {"id": "FF-029", "loc": "Burlington, VT", "type": "Not published in source", "value": 117611.96, "valueLabel": "Taxes, interest, costs & penalties due"},
+  {"id": "FF-030", "loc": "Erin, NY", "type": "Manufactured Home", "value": 87000, "valueLabel": "List price"},
+  {"id": "FF-031", "loc": "Central Square, NY", "type": "Manufactured Home", "value": 85000, "valueLabel": "List price"},
+  {"id": "FF-032", "loc": "Massena, NY", "type": "Single Family Home", "value": 85000, "valueLabel": "List price"},
+  {"id": "FF-033", "loc": "Toms River, NJ", "type": "Single Family Home", "value": 360000, "valueLabel": "List price"},
+  {"id": "FF-034", "loc": "Taunton, MA", "type": "Single Family Home", "value": 360000, "valueLabel": "List price"},
+  {"id": "FF-035", "loc": "New Britain, CT", "type": "Single Family Home", "value": 225000, "valueLabel": "List price"},
+  {"id": "FF-036", "loc": "Feasterville Trevose, PA", "type": "Single Family Home", "value": 305000, "valueLabel": "List price"},
+  {"id": "FF-037", "loc": "Philadelphia, PA", "type": "Single Family Home", "value": 83000, "valueLabel": "List price"},
+  {"id": "FF-038", "loc": "Bentleyville, PA", "type": "Single Family Home", "value": 24300, "valueLabel": "List price"},
+  {"id": "FF-039", "loc": "Glen Burnie, MD", "type": "Single Family Home", "value": 227500, "valueLabel": "List price"},
+  {"id": "FF-040", "loc": "South Tamworth, NH", "type": "Single Family Home", "value": 310000, "valueLabel": "List price"}
 ]
 };
