@@ -63,7 +63,8 @@ var PROPERTIES = {
   {"id": "FC-020", "loc": "Bangor, ME", "type": "Single Family Home", "value": 249000, "valueLabel": "List price"},
   {"id": "FC-021", "loc": "West Warwick, RI", "type": "Condo", "value": 292000, "valueLabel": "List price"},
   {"id": "FC-022", "loc": "Tiverton, RI", "type": "Condo", "value": 268000, "valueLabel": "List price"},
-  {"id": "FC-023", "loc": "New Hampton, NH", "type": "Single Family Home", "value": 220000, "valueLabel": "List price"}
+  {"id": "FC-023", "loc": "New Hampton, NH", "type": "Single Family Home", "value": 220000, "valueLabel": "List price"},
+  {"id": "FC-024", "loc": "Great Falls, MT", "type": "Single Family Home", "value": 150288, "valueLabel": "List price (price reduced)"}
 ],
 "fixflip": [
   {"id": "FF-001", "loc": "Willimantic, CT", "type": "Single Family Home", "value": 235000, "valueLabel": "List price"},
@@ -105,6 +106,7 @@ var PROPERTIES = {
   {"id": "FF-037", "loc": "Philadelphia, PA", "type": "Single Family Home", "value": 83000, "valueLabel": "List price"},
   {"id": "FF-038", "loc": "Bentleyville, PA", "type": "Single Family Home", "value": 24300, "valueLabel": "List price"},
   {"id": "FF-039", "loc": "Glen Burnie, MD", "type": "Single Family Home", "value": 227500, "valueLabel": "List price"},
-  {"id": "FF-040", "loc": "South Tamworth, NH", "type": "Single Family Home", "value": 310000, "valueLabel": "List price"}
+  {"id": "FF-040", "loc": "South Tamworth, NH", "type": "Single Family Home", "value": 310000, "valueLabel": "List price"},
+  {"id": "FF-041", "loc": "Frankfort, IN", "type": "Single Family Home", "value": 116000, "valueLabel": "List price (price reduced)"}
 ]
 };
