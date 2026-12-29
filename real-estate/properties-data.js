@@ -38,7 +38,15 @@ var PROPERTIES = {
   {"id": "RE-030", "loc": "New Britain, CT", "type": "Single Family Home", "value": 235000, "valueLabel": "List price"},
   {"id": "RE-031", "loc": "Bethlehem, PA", "type": "Single Family Home", "value": 208000, "valueLabel": "List price"},
   {"id": "RE-032", "loc": "Levittown, PA", "type": "Single Family Home", "value": 380000, "valueLabel": "List price"},
-  {"id": "RE-033", "loc": "Baltimore, MD", "type": "Single Family Home", "value": 315000, "valueLabel": "List price"}
+  {"id": "RE-033", "loc": "Baltimore, MD", "type": "Single Family Home", "value": 315000, "valueLabel": "List price"},
+  {"id": "RE-034", "loc": "Decatur, NE", "type": "Land", "value": 10000, "valueLabel": "Starting bid"},
+  {"id": "RE-035", "loc": "Mount Laurel, NJ", "type": "Condo", "value": 270000, "valueLabel": "List price"},
+  {"id": "RE-036", "loc": "Buna, TX", "type": "Single Family Home", "value": 254840, "valueLabel": "List price"},
+  {"id": "RE-037", "loc": "Warren, OH", "type": "Single Family Home", "value": 200000, "valueLabel": "List price"},
+  {"id": "RE-038", "loc": "Mountain View, AR", "type": "Single Family Home", "value": 180000, "valueLabel": "List price"},
+  {"id": "RE-039", "loc": "El Paso, TX", "type": "Single Family Home", "value": 306000, "valueLabel": "List price"},
+  {"id": "RE-040", "loc": "Crandall, TX", "type": "Single Family Home", "value": 150000, "valueLabel": "List price"},
+  {"id": "RE-041", "loc": "Peyton, CO", "type": "Single Family Home", "value": 290000, "valueLabel": "List price"}
 ],
 "foreclosure": [
   {"id": "FC-001", "loc": "Denham Springs, LA", "type": "Single Family Home", "value": 305000, "valueLabel": "List price"},
@@ -107,6 +115,8 @@ var PROPERTIES = {
   {"id": "FF-038", "loc": "Bentleyville, PA", "type": "Single Family Home", "value": 24300, "valueLabel": "List price"},
   {"id": "FF-039", "loc": "Glen Burnie, MD", "type": "Single Family Home", "value": 227500, "valueLabel": "List price"},
   {"id": "FF-040", "loc": "South Tamworth, NH", "type": "Single Family Home", "value": 310000, "valueLabel": "List price"},
-  {"id": "FF-041", "loc": "Frankfort, IN", "type": "Single Family Home", "value": 116000, "valueLabel": "List price (price reduced)"}
+  {"id": "FF-041", "loc": "Frankfort, IN", "type": "Single Family Home", "value": 116000, "valueLabel": "List price (price reduced)"},
+  {"id": "FF-042", "loc": "North Royalton, OH", "type": "Single Family Home", "value": 275000, "valueLabel": "List price"},
+  {"id": "FF-043", "loc": "White Haven, PA", "type": "Single Family Home", "value": 129600, "valueLabel": "List price (price reduced)"}
 ]
 };
